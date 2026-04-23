@@ -1,0 +1,17 @@
+/Users/hesandudiss/IIT - UoW/L5/Semester 2/Client-Server Architectures/CW/Submission/smartcampus/src/main/java/com/smartcampus/model/ErrorMessage.java
+/Users/hesandudiss/IIT - UoW/L5/Semester 2/Client-Server Architectures/CW/Submission/smartcampus/src/main/java/com/smartcampus/resource/SensorResource.java
+/Users/hesandudiss/IIT - UoW/L5/Semester 2/Client-Server Architectures/CW/Submission/smartcampus/src/main/java/com/smartcampus/resource/RoomResource.java
+/Users/hesandudiss/IIT - UoW/L5/Semester 2/Client-Server Architectures/CW/Submission/smartcampus/src/main/java/com/smartcampus/exception/LinkedResourceNotFoundExceptionMapper.java
+/Users/hesandudiss/IIT - UoW/L5/Semester 2/Client-Server Architectures/CW/Submission/smartcampus/src/main/java/com/smartcampus/model/Room.java
+/Users/hesandudiss/IIT - UoW/L5/Semester 2/Client-Server Architectures/CW/Submission/smartcampus/src/main/java/com/smartcampus/resource/DiscoveryResource.java
+/Users/hesandudiss/IIT - UoW/L5/Semester 2/Client-Server Architectures/CW/Submission/smartcampus/src/main/java/com/smartcampus/exception/LinkedResourceNotFoundException.java
+/Users/hesandudiss/IIT - UoW/L5/Semester 2/Client-Server Architectures/CW/Submission/smartcampus/src/main/java/com/smartcampus/exception/RoomNotEmptyExceptionMapper.java
+/Users/hesandudiss/IIT - UoW/L5/Semester 2/Client-Server Architectures/CW/Submission/smartcampus/src/main/java/com/smartcampus/exception/GlobalExceptionMapper.java
+/Users/hesandudiss/IIT - UoW/L5/Semester 2/Client-Server Architectures/CW/Submission/smartcampus/src/main/java/com/smartcampus/exception/SensorUnavailableException.java
+/Users/hesandudiss/IIT - UoW/L5/Semester 2/Client-Server Architectures/CW/Submission/smartcampus/src/main/java/com/smartcampus/model/SensorReading.java
+/Users/hesandudiss/IIT - UoW/L5/Semester 2/Client-Server Architectures/CW/Submission/smartcampus/src/main/java/com/smartcampus/model/Sensor.java
+/Users/hesandudiss/IIT - UoW/L5/Semester 2/Client-Server Architectures/CW/Submission/smartcampus/src/main/java/com/smartcampus/exception/RoomNotEmptyException.java
+/Users/hesandudiss/IIT - UoW/L5/Semester 2/Client-Server Architectures/CW/Submission/smartcampus/src/main/java/com/smartcampus/resource/DataStore.java
+/Users/hesandudiss/IIT - UoW/L5/Semester 2/Client-Server Architectures/CW/Submission/smartcampus/src/main/java/com/smartcampus/exception/SensorUnavailableExceptionMapper.java
+/Users/hesandudiss/IIT - UoW/L5/Semester 2/Client-Server Architectures/CW/Submission/smartcampus/src/main/java/com/smartcampus/resource/SensorReadingResource.java
+/Users/hesandudiss/IIT - UoW/L5/Semester 2/Client-Server Architectures/CW/Submission/smartcampus/src/main/java/com/smartcampus/filter/LoggingFilter.java
